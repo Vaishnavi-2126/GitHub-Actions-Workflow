@@ -1,0 +1,16 @@
+{
+  "name": "github-actions-demo",
+  "version": "1.0.0",
+  "description": "Demo project for GitHub Actions",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "build": "echo Build successful"
+  },
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.6.1"
+  }
+}
+
